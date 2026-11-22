@@ -1,0 +1,18 @@
+.red {
+    color: rgb(0, 0, 0);
+}
+.green {
+    color: rgb(1, 2, 1);
+}
+.violet {
+    color: rgb(152, 16, 152);
+}
+.strong {
+    font-weight: bold;
+}
+.yellow {
+    color: rgb(8, 162, 134);
+}
+.gray {
+    color: rgb(10, 1, 253);
+}
