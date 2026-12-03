@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire</title>
+</head>
+<body>
+    <h1>Bienvenue sur la page de formulaire</h1>
+
+<form action="/traitement" method="post">
+
+<label for="nom">Nom : </label>
+
+<input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+<label for="email">Email:</label>
+
+<input type="email" id="email" name="email" placeholder="Votre email"
+
+required>
+
+<label for="mdp">Mot de passe: </label>
+
+<input type="password" id="mdp" name="mdp" placeholder="........"
+
+required>
+<label for="user_email">Votre adresse email :</label>
+<input
+    type="email"
+    id="user_email"
+    name="email"
+    placeholder="prenom.nom@domaine.tg"
+    value=""
+    required
+>
+<div class="form-group">
+    <label for="message">Votre message :</label>
+    <textarea
+        id="message"
+        name="message"
+        rows="6"
+        cols="35"
+        placeholder="Écrivez votre texte ici..."
+        required
+        minlength="10"
+    ></textarea>
+</div>
+<label for="pays">Sélectionnez votre pays :</label>
+<select id="pays" name="pays" required>
+    <!-- Option d'invite par défaut -->
+    <option value="">-- Choisissez un pays --</option>
+
+    <option value="tg" selected>Togo</option>
+    <option value="bj">Bénin</option>
+    <option value="ci">Côte d'Ivoire</option>
+    <option value="gh">Ghana</option>
+    <option value="fr">France</option>
+</select>
+
+</form>
